@@ -1,0 +1,13 @@
+{
+    "title": "Ambient AI Composition Test 1",
+    "tempo": 75,
+    "root_key": 55,
+    "global_scale": [0, 2, 4, 7, 9],
+    "structure_map": [
+        {"section": "Verse", "mood": "Nebula", "progression": [1, 5, 6, 4], "repeats": 2},
+        {"section": "Chorus", "mood": "Nebula_Bright", "progression": [4, 1, 5, 1], "repeats": 1},
+        {"section": "Bridge", "mood": "Ambient_Sweep", "progression": [6, 4, 2, 5], "chaos_on": true, "repeats": 1},
+        {"section": "Chorus", "mood": "Nebula_Bright", "progression": [4, 1, 5, 1], "repeats": 1},
+        {"section": "Outro", "mood": "Nebula", "progression": [6, 1], "repeats": 4}
+    ]
+}
